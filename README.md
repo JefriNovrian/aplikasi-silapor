@@ -1,17 +1,42 @@
-# aplikasi_silapor
+# 📱 SILAPOR
 
-A new Flutter project.
+Sistem Informasi Laporan Harian Berbasis Flutter dan Firebase.
 
-## Getting Started
+## 📖 Deskripsi
 
-This project is a starting point for a Flutter application.
+SILAPOR merupakan aplikasi mobile berbasis Flutter yang dirancang untuk membantu proses pelaporan kegiatan harian secara digital. Aplikasi ini menyediakan fitur autentikasi pengguna, pencatatan laporan kegiatan, proses persetujuan oleh admin dan atasan, serta penyimpanan data menggunakan Firebase.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🚀 Teknologi yang Digunakan
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+
+---
+
+## ✨ Fitur Utama
+
+- Login Multi Role
+- Dashboard Admin
+- Dashboard Anggota
+- Dashboard Atasan
+- Input Laporan Kegiatan
+- Upload Foto Kegiatan
+- Persetujuan Admin
+- Persetujuan Atasan
+- Leaderboard
+- Perhitungan Skor Kinerja
+
+---
+
+## 👩‍💻 Developer
+
+**Annisa Rahmah Fadillah**
+
+Politeknik Negeri Sriwijaya
+
+Program Studi Manajemen Informatika
