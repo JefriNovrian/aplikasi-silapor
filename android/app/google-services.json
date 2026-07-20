@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "133903343876",
+    "project_id": "silapor-8d60f",
+    "storage_bucket": "silapor-8d60f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133903343876:android:1a630e8d87f7345eeab051",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_silapor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9__AGW5KkTI53d_zFaOIuKB7XgBZxmQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
